@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="uz"><head><meta charset="utf-8">
 <title>Asadbek Abduqodirov</title>
-<meta name="description" content="Personal portfolio site in Uzbek for Asadbek Abduqodirov, a frontend developer in Tashkent who makes websites and web apps for local businesses. Turquoise first screen with a laptop and phone that switch between three sample sites, then tilting 3D sample cards, live interface components to try, flip cards of skills, prices, working steps and a Telegram contact.">
+<meta name="description" content="Personal portfolio site in Uzbek for Asadbek Abduqodirov, a frontend developer in Tashkent who makes websites and web apps for local businesses. Turquoise first screen with a laptop and phone that switch between four sample sites, then tilting 3D sample cards, live interface components to try, flip cards of skills, prices, working steps and a Telegram contact.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@400;500;700;800&display=swap">
 <style>
@@ -43,7 +43,7 @@ nav a{padding:12px;text-decoration:none;font-weight:500}nav a:hover{text-decorat
 .head p{color:var(--soft)}
 .works{display:grid;gap:28px}
 .work{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);border-radius:22px;overflow:hidden;background:var(--c);color:var(--t)}
-.work:nth-child(2){grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.work:nth-child(2) figure{order:2}
+.work:nth-child(even){grid-template-columns:minmax(0,5fr) minmax(0,7fr)}.work:nth-child(even) figure{order:2}
 .work figure{padding:28px 28px 0;align-self:end}
 .work img{border-radius:12px 12px 0 0;aspect-ratio:16/10;object-fit:cover;object-position:top}
 .work div{padding:36px;align-self:center}
@@ -73,7 +73,7 @@ footer .btn{background:#2b0700;color:#fff}
 footer .btn.alt{background:none;color:#2b0700;box-shadow:inset 0 0 0 2px #2b0700}
 footer small{display:block;margin-top:44px;font-size:15px}
 
-@media(max-width:860px){nav a:nth-child(2){display:none}.hero,.head,.work,.work:nth-child(2),.me{grid-template-columns:minmax(0,1fr)}.hero{padding-top:12px}.work:nth-child(2) figure{order:0}.work figure{padding:18px 18px 0}.work img{border-radius:12px}.work div{padding:24px}.steps{grid-template-columns:1fr 1fr}.head{margin-bottom:28px}}
+@media(max-width:860px){nav a:nth-child(2){display:none}.hero,.head,.work,.work:nth-child(even),.me{grid-template-columns:minmax(0,1fr)}.hero{padding-top:12px}.work:nth-child(even) figure{order:0}.work figure{padding:18px 18px 0}.work img{border-radius:12px}.work div{padding:24px}.steps{grid-template-columns:1fr 1fr}.head{margin-bottom:28px}}
 @media(max-width:560px){nav a:not(:last-child){display:none}.steps,dl{grid-template-columns:minmax(0,1fr)}.price li{grid-template-columns:minmax(0,1fr)}.price b{text-align:left}.phone{border-radius:13px}.phone img{border-radius:9px}.lid{border-radius:11px 11px 0 0}.base{height:12px}.stage{padding-bottom:22px}.tabs button{padding:8px 12px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 
@@ -155,7 +155,7 @@ footer .user:hover{text-decoration:underline;text-decoration-thickness:6px;text-
 <div class="tabs" id="tabs" role="group" aria-label="Namunani tanlang"></div></div>
 </div></header>
 
-<section id="ishlar"><div class="head"><h2>Uch soha uchun uch xil namuna</h2><p>Bular mijoz buyurtmasi emas, imkoniyatni ko‘rsatish uchun tayyorlangan namunalar. Ulardagi biznes nomlari va narxlar o‘ylab topilgan.</p></div>
+<section id="ishlar"><div class="head"><h2>To‘rt soha uchun to‘rt xil namuna</h2><p>Bular mijoz buyurtmasi emas, imkoniyatni ko‘rsatish uchun tayyorlangan namunalar. Ulardagi biznes nomlari va narxlar o‘ylab topilgan.</p></div>
 <div class="works" id="works"></div>
 <p style="margin-top:22px;font-size:14px;color:var(--soft)">Mehmon uyi rasmlaridagi suratlar: Registon, Kraftabbas; Tillakori shifti, Nikolai Bulykin. Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, o‘zgartirilgan.</p></section>
 
@@ -190,10 +190,11 @@ footer .user:hover{text-decoration:underline;text-decoration-thickness:6px;text-
 const S=[
 {k:'til2',n:'Til markazi',c:'#070a12',t:'#ffffff',u:'https://asadeum.github.io/namuna-lingua/',f:['Sahifani surganda shahardan shaharga aylanadigan 3D Yer','6 savolli ingliz tili darajasi testi','Guruhni til, filial va vaqt bo‘yicha tanlash']},
 {k:'dental2',n:'Stomatologiya',c:'#e6e3de',t:'#1c1c1e',u:'https://asadeum.github.io/namuna-dental/',f:['Surganda qismlarga ajraladigan 3D implant','32 tishli xaritada narxni hisoblash','Kun va vaqt tanlab yozilish']},
-{k:'hovli2',n:'Samarqand mehmon uyi',c:'#2b1710',t:'#f7e6cf',u:'https://asadeum.github.io/namuna-hovli/',f:['Registondan xona ichiga olib kiradigan 3D kamera','Ingliz, o‘zbek va rus tillarida','Sana tanlansa, jami narx hisoblanadi']}];
+{k:'hovli2',n:'Samarqand mehmon uyi',c:'#2b1710',t:'#f7e6cf',u:'https://asadeum.github.io/namuna-hovli/',f:['Registondan xona ichiga olib kiradigan 3D kamera','Ingliz, o‘zbek va rus tillarida','Sana tanlansa, jami narx hisoblanadi']},
+{k:'taom',n:'Restoran va kafe',c:'#0b4a40',t:'#fff4da',u:'https://asadeum.github.io/portfolio/taom/',f:['Surganda 3D ko‘rinishda yig‘iladigan osh','Menyu, savat va jami narx','Zal xaritasidan stol band qilish']}];
 const $=i=>document.getElementById(i);
 $('works').innerHTML=S.map(s=>`<article class="work tilt rise" style="--c:${s.c};--t:${s.t}"><figure><img src="${s.k}-desktop.webp" width="1440" height="900" alt="${s.n} namuna sayti"></figure><div><h3>${s.n}</h3><ul>${s.f.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn" href="${s.u}">Namunani ochish</a></div><i class="glare"></i></article>`).join('');
-$('tabs').innerHTML=S.map((s,i)=>`<button type="button" id="tab-${s.k}" aria-pressed="${!i}">${s.n}</button>`).join('');
+$('tabs').innerHTML=S.map((s,i)=>`<button type="button" id="tab-${s.k}" aria-pressed="${!i}">${s.n.replace('Samarqand mehmon','Mehmon')}</button>`).join('');
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const pick=(box,b)=>[...box.children].forEach(x=>x.setAttribute('aria-pressed',x===b));
 let cur=0;
@@ -231,12 +232,12 @@ plot(0);$('per').onclick=e=>{const b=e.target.closest('button');if(b){pick($('pe
 
 const seen=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');seen.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll('.rise').forEach(e=>seen.observe(e));
-const foot=new IntersectionObserver(es=>$('fly').classList.toggle('off',es[0].isIntersecting));foot.observe($('aloqa'));
+const near=new Set(),foot=new IntersectionObserver(es=>{es.forEach(e=>near[e.isIntersecting?'add':'delete'](e.target));$('fly').classList.toggle('off',near.size>0)});foot.observe($('aloqa'));foot.observe($('tabs'));
 
 if(!calm){
  const set=(e,x,y)=>{e.style.setProperty('--rx',x.toFixed(2)+'deg');e.style.setProperty('--ry',y.toFixed(2)+'deg')};
  if(matchMedia('(hover:hover)').matches){
-  const lean=(zone,el,k,ry)=>{zone.addEventListener('pointermove',e=>{const r=zone.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;set(el,(.5-y)*k,(x-.5)*k*1.4);el.style.setProperty('--mx',x*100+'%');el.style.setProperty('--my',y*100+'%')});zone.addEventListener('pointerleave',()=>set(el,0,ry))};
+  const lean=(zone,el,k,ry)=>{zone.addEventListener('pointermove',e=>{if(e.target.closest('a,button'))return;const r=zone.getBoundingClientRect(),x=(e.clientX-r.left)/r.width,y=(e.clientY-r.top)/r.height;set(el,(.5-y)*k,(x-.5)*k*1.4);el.style.setProperty('--mx',x*100+'%');el.style.setProperty('--my',y*100+'%')});zone.addEventListener('pointerleave',()=>set(el,0,ry))};
   lean($('stage'),$('lap'),14,-7);
   document.querySelectorAll('.work').forEach(e=>lean(e,e,9,0));document.querySelectorAll('.ui').forEach(e=>lean(e,e,6,0));
  }else{
