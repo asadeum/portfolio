@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="uz"><head><meta charset="utf-8">
 <title>Asadbek Abduqodirov</title>
-<meta name="description" content="Personal portfolio site in Uzbek for Asadbek Abduqodirov, a frontend developer in Tashkent who makes websites and web apps for local businesses. Turquoise first screen with a laptop and phone that switch between four sample sites, then tilting 3D sample cards, live interface components to try, flip cards of skills, prices, working steps and a Telegram contact.">
+<meta name="description" content="Personal portfolio site in Uzbek for Asadbek Abduqodirov, a frontend developer in Tashkent who makes websites and web apps for local businesses. Turquoise first screen with a laptop and phone that switch between five sample sites, then tilting 3D sample cards, live interface components to try, flip cards of skills, prices, working steps and a Telegram contact.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geologica:wght@400;500;700;800&display=swap">
 <style>
@@ -155,9 +155,9 @@ footer .user:hover{text-decoration:underline;text-decoration-thickness:6px;text-
 <div class="tabs" id="tabs" role="group" aria-label="Namunani tanlang"></div></div>
 </div></header>
 
-<section id="ishlar"><div class="head"><h2>To‘rt soha uchun to‘rt xil namuna</h2><p>Bular mijoz buyurtmasi emas, imkoniyatni ko‘rsatish uchun tayyorlangan namunalar. Ulardagi biznes nomlari va narxlar o‘ylab topilgan.</p></div>
+<section id="ishlar"><div class="head"><h2>To‘rt soha uchun besh xil namuna</h2><p>Bular mijoz buyurtmasi emas, imkoniyatni ko‘rsatish uchun tayyorlangan namunalar. Ulardagi biznes nomlari va narxlar o‘ylab topilgan.</p></div>
 <div class="works" id="works"></div>
-<p style="margin-top:22px;font-size:14px;color:var(--soft)">Mehmon uyi rasmlaridagi suratlar: Registon, Kraftabbas; Tillakori shifti, Nikolai Bulykin. Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, o‘zgartirilgan.</p></section>
+<p style="margin-top:22px;font-size:14px;color:var(--soft)">Samarqand mehmon uyi rasmlaridagi suratlar: Registon, Kraftabbas; Tillakori shifti, Nikolai Bulykin. Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, o‘zgartirilgan.</p></section>
 
 <section id="komponentlar"><div class="head"><h2>Bosib, sinab ko‘ring</h2><p>Saytingizga qo‘shsa bo‘ladigan jonli bo‘laklar. Ichidagi narx va raqamlar namuna, hech narsa yuborilmaydi.</p></div>
 <div class="kit">
@@ -191,10 +191,11 @@ const S=[
 {k:'til2',n:'Til markazi',c:'#070a12',t:'#ffffff',u:'https://asadeum.github.io/namuna-lingua/',f:['Sahifani surganda shahardan shaharga aylanadigan 3D Yer','6 savolli ingliz tili darajasi testi','Guruhni til, filial va vaqt bo‘yicha tanlash']},
 {k:'dental2',n:'Stomatologiya',c:'#e6e3de',t:'#1c1c1e',u:'https://asadeum.github.io/namuna-dental/',f:['Surganda qismlarga ajraladigan 3D implant','32 tishli xaritada narxni hisoblash','Kun va vaqt tanlab yozilish']},
 {k:'hovli2',n:'Samarqand mehmon uyi',c:'#2b1710',t:'#f7e6cf',u:'https://asadeum.github.io/namuna-hovli/',f:['Registondan xona ichiga olib kiradigan 3D kamera','Ingliz, o‘zbek va rus tillarida','Sana tanlansa, jami narx hisoblanadi']},
-{k:'taom',n:'Restoran va kafe',c:'#0b4a40',t:'#fff4da',u:'https://asadeum.github.io/namuna-taom/',f:['Surganda 3D ko‘rinishda yig‘iladigan osh','Menyu, savat va jami narx','Zal xaritasidan stol band qilish']}];
+{k:'taom',n:'Restoran va kafe',c:'#0b4a40',t:'#fff4da',u:'https://asadeum.github.io/namuna-taom/',f:['Surganda 3D ko‘rinishda yig‘iladigan osh','Menyu, savat va jami narx','Zal xaritasidan stol band qilish']},
+{k:'darvoza',n:'Buxoro mehmon uyi',c:'#0f4f55',t:'#f6ead8',u:'https://asadeum.github.io/namuna-darvoza/',f:['Surganda ochiladigan o‘ymakor 3D darvoza','Kunduzdan kechga aylanadigan hovli','Mehmonlar soni va sanaga qarab xona va narx']}];
 const $=i=>document.getElementById(i);
 $('works').innerHTML=S.map(s=>`<article class="work tilt rise" style="--c:${s.c};--t:${s.t}"><figure><img src="${s.k}-desktop.webp" width="1440" height="900" alt="${s.n} namuna sayti"></figure><div><h3>${s.n}</h3><ul>${s.f.map(x=>`<li>${x}</li>`).join('')}</ul><a class="btn" href="${s.u}">Namunani ochish</a></div><i class="glare"></i></article>`).join('');
-$('tabs').innerHTML=S.map((s,i)=>`<button type="button" id="tab-${s.k}" aria-pressed="${!i}">${s.n.replace('Samarqand mehmon','Mehmon')}</button>`).join('');
+$('tabs').innerHTML=S.map((s,i)=>`<button type="button" id="tab-${s.k}" aria-pressed="${!i}">${s.n.replace(' mehmon uyi','')}</button>`).join('');
 const calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const pick=(box,b)=>[...box.children].forEach(x=>x.setAttribute('aria-pressed',x===b));
 let cur=0;
