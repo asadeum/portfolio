@@ -4,7 +4,7 @@ Asadbek Abduqodirovning portfolio sayti: namuna ishlar, sinab ko‘riladigan UI 
 
 **[Saytni ochish](https://asadeum.github.io/portfolio/)**
 
-Restoran va kafe uchun 3D namuna shu repozitoriyda, `taom/` papkasida: **[Namuna Taom](https://asadeum.github.io/portfolio/taom/)**. Restoran nomi va narxlar o‘ylab topilgan, formalar hech narsa yubormaydi.
+Restoran va kafe uchun 3D namuna alohida repozitoriyda: **[Namuna Taom](https://github.com/asadeum/namuna-taom)**. `taom/` papkasi avval yuborilgan havolalar ishlashi uchun qoldirilgan.
 
 ## Texnologiyalar
 
